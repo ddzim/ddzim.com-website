@@ -1,0 +1,398 @@
+{
+  "site": {
+    "name": "DDZIM PPC",
+    "owner": "David Zimmermann",
+    "domain": "courses.ddzim.me",
+    "tagline": "Master Amazon Ads Growth",
+    "email": "david@ddzim.me"
+  },
+  "navigation": {
+    "main": [
+      { "label": "Services", "url": "https://courses.ddzim.me/l/products" },
+      { "label": "My Secrets", "url": "https://secrets.ddzim.me" },
+      { "label": "Top Tools", "url": "https://courses.ddzim.me/p/amazon-tools-league-vip" },
+      { "label": "Free Tools", "url": "https://courses.ddzim.me/p/free-amazon-fba-tools" },
+      { "label": "Enroll", "url": "https://courses.ddzim.me/p/amazon-ads-scaling-system" }
+    ],
+    "footer": [
+      { "label": "News", "url": "https://www.linkedin.com/company/ddzimPPC" },
+      { "label": "Contact", "url": "https://courses.ddzim.me/p/contact" },
+      { "label": "About me", "url": "https://courses.ddzim.me/p/about-me" },
+      { "label": "Terms of Use", "url": "https://courses.ddzim.me/p/terms" },
+      { "label": "Privacy Policy", "url": "https://courses.ddzim.me/p/privacy" }
+    ]
+  },
+  "social": {
+    "facebook": "https://facebook.com/ddzimFBA",
+    "twitter": "https://x.com/ddzimPPC",
+    "linkedin": "https://www.linkedin.com/in/ddzim",
+    "youtube": "https://youtube.com/@ddzim",
+    "instagram": "https://instagram.com/ddzimPPC"
+  },
+  "pages": {
+    "homepage": {
+      "hero": {
+        "greeting": "Hi, I'm David",
+        "headline": "I help ambitious brand owners & agencies",
+        "subheadline": "Use Amazon Ads to grow profitably",
+        "description": "With the right Skill Set, Systems & Software.",
+        "quote": "\"You do not rise to the level of your goals, you fall to the level of your systems.\" - James Clear",
+        "cta": {
+          "text": "GET STARTED FOR FREE",
+          "url": "https://secrets.ddzim.me/amazon-profit-formula"
+        },
+        "image": "assets/images/david-transparent.png"
+      },
+      "featuredBy": {
+        "title": "Featured by",
+        "logos": [
+          "ecomist",
+          "sellozo",
+          "PACVUE",
+          "BidX",
+          "VELOCITY",
+          "smartscout",
+          "m19",
+          "ppc",
+          "XENA"
+        ],
+        "image": "assets/logos/featured-by.png"
+      },
+      "amazonToolsLeague": {
+        "title": "Known from the Amazon Tools League",
+        "description": "Trusted by thousands of sellers for delivering FULL transparency to them. Our community loves learning about the best tools that actually deliver on the promise of making Amazon easier.",
+        "link": {
+          "text": "the best tools",
+          "url": "https://www.youtube.com/@ddzim"
+        },
+        "image": "assets/images/amazon-tools-league.png"
+      },
+      "freeCourse": {
+        "title": "Amazon Ads cannot win alone",
+        "subtitle": "Your Amazon Advertising's success is dependent on a large set of external factors.",
+        "description": "I cover them all in this FREE 2-Week Email course:",
+        "courseName": "The Amazon Profit Formula",
+        "cta": {
+          "text": "GET STARTED NOW",
+          "url": "https://secrets.ddzim.me/amazon-profit-formula"
+        }
+      },
+      "whatYouLearn": {
+        "title": "What will you learn?",
+        "subtitle": "Get ready to be spoiled with a ton of winning hacks and tools!",
+        "description": "Learn how the very top Amazon brands improve every single KPI and grow their profits.",
+        "bulletPoints": [
+          "The actual formula to grow your profits on Amazon from every angle: ((A * B) * C * (D * E) - (((X* Y) * Z) + R)",
+          "The best techniques and tools to positively influence each metric",
+          "The No-BS advice you wish you had when you started out"
+        ],
+        "footer": {
+          "title": "And this is just the start.",
+          "description": "In the end you can decide for yourself if you want to move on to my full course, the Amazon Ads Scaling System (A.A.S.S.). But for now, I'm making this one A.A.S.S. chapter completely free, as it's the basis of any success you may have on Amazon."
+        }
+      },
+      "testimonials": {
+        "title": "Trusted by 1100+ Clients",
+        "subtitle": "Feedback from other brand owners, including for my original 'Amazon Ads Fundamentals' course.",
+        "image": "assets/testimonials/amazon-ads-fundamentals-reviews.png"
+      }
+    },
+    "coursePage": {
+      "hero": {
+        "title": "Master Amazon Ads Growth",
+        "subtitle": "A proven A to Z program to reach your advertising goals while saving countless hours in campaign creation & optimization.",
+        "cta": "🔓 Unlock Lifetime Access (100% Money Back Satisfaction Guarantee)"
+      },
+      "intro": {
+        "title": "Automate Amazon Ads the right way",
+        "subtitle": "9+ years of Amazon Advertising experience packed into roughly 7 hours of video & text lessons.",
+        "note": "But it's much more than just education..."
+      },
+      "courseDescription": {
+        "title": "The A.A.S.S. is more than a course.",
+        "points": [
+          "You not only learn about the best Amazon PPC strategies. You also receive multiple time saving templates that cost me hundreds of hours to perfect.",
+          "Gain access to the most detailed Amazon ads software reviews and rankings.",
+          "And join a community of other entrepreneurs to share PPC learnings and software experiences.",
+          "Unlike Meta and Google Ads, software is a KEY component for Amazon Ads management."
+        ],
+        "note": "The system has been in the works since 2020 and is constantly updated."
+      },
+      "socialProof": {
+        "title": "1100+ happy students trust me",
+        "subtitle": "Feedback from other entrepreneurs like you, including for my initial Amazon Ads \"Fundamentals\" course."
+      },
+      "guarantee": {
+        "title": "And best of all?",
+        "subtitle": "It's completely risk-free with a full-180-day-money-back satisfaction guarantee!",
+        "note": "(The largest guarantee made in the Amazon FBA market)"
+      },
+      "whatYouLearn": {
+        "title": "What will you learn? (the Education part)",
+        "value": "(Value: $995)",
+        "topics": [
+          "Which of your products should you prioritise?",
+          "The KPIs no one talks about that you HAVE TO consider before creating ads.",
+          "Which targets deserve most of your ad spend?",
+          "Actual Quick Wins - 5 campaign strategies that work every time to generate additional highly profitable sales.",
+          "15+ Optimisation Hacks - clean up your account from ad waste and improve performance in minutes.",
+          "How real campaign preparation works - showing you my exact process of creating all types of campaigns.",
+          "How to research and organise targets with long-term success in mind.",
+          "How to set up your budgets and bids (and bid modifiers) in a smart way right from the start.",
+          "The 6 top ad strategies every single (somewhat important) product of yours should be making use of.",
+          "And HOW exactly to make use of them.",
+          "The 5 advanced campaign strategies top agencies use - under the right circumstances.",
+          "7 additional little known campaign strategies you can get that last 5-10% out of an important product of yours.",
+          "How and when to bulk create several campaigns at once (with the A.A.S.S. templates that keep up systemised campaign naming)",
+          "The Tactical Optimisation SOPs & Automations you need (on campaign, target and search term level)",
+          "And, of course, how to do it all the smart way with software.",
+          "See the big picture - where and how can you increase profits for every product.",
+          "The most advanced tactics to move every KPI in the right direction (Profits!).",
+          "How to Launch Products with Amazon Ads (and other means)",
+          "And finally, how to manage your budget and easily keep your TACOS targets under control."
+        ]
+      },
+      "bonuses": {
+        "title": "What else will you get?",
+        "items": [
+          {
+            "item": "ALL of my most up to date Amazon software overviews with adaptable scoring systems for your specific needs",
+            "value": "$2996"
+          },
+          { "item": "Your new product hub & prioritisation system", "value": "$1997" },
+          { "item": "Template to systematically find profitable starting bids", "value": "$497" },
+          { "item": "Template for campaign budget and product launch planning", "value": "$497" },
+          { "item": "Template for smart campaign naming & preparation", "value": "$497" },
+          { "item": "Templates for rapid bulk campaign creation", "value": "$1497" },
+          {
+            "item": "Advanced CTR Levers - Double your click-through-rate and double your sales!",
+            "value": "$497"
+          },
+          {
+            "item": "My exact keyword research & prioritisation system to ensure your ad spend is going where it should be going.",
+            "value": "$298"
+          },
+          {
+            "item": "A set of clear ads management SOPs, exact automation tactics & my recommended calendar blocks.",
+            "value": "$498"
+          },
+          {
+            "item": "Lifetime access to our private community, including regular group calls",
+            "value": "$2996"
+          }
+        ]
+      },
+      "targetAudience": {
+        "title": "Who is this course for?",
+        "audiences": [
+          {
+            "label": "5-7 Figure Brand Owners",
+            "description": "getting serious about Amazon ads and wanting a truly skilled team with a system that works."
+          },
+          {
+            "label": "Heads of eCommerce",
+            "description": "educating themselves before trusting someone external to handle their ad spend."
+          },
+          {
+            "label": "Amazon ads agencies",
+            "description": "looking to easily and regularly onboard new super professionals and cut down their campaign creation & optimisation time with proper & safe automation."
+          }
+        ]
+      },
+      "features": [
+        {
+          "title": "15+ Winning Strategies",
+          "description": "Learn about ALL strategies used by top Amazon PPC agencies. Including thorough checklists, my suggested weekly calendar blocks, campaign naming templates and detailed explanations on when/how to create them.",
+          "image": "assets/images/high-five-office.png"
+        },
+        {
+          "title": "Templates & Cheat Sheets",
+          "description": "The AASS will be the centre of all your actions, helping you prioritise like the top 100 sellers. You'll also access several sheets to manage keywords, analyse performance, or bulk create campaigns in a matter of minutes, not hours.",
+          "image": "assets/images/template-screenshots.png"
+        },
+        {
+          "title": "See through Software Jungle",
+          "description": "Gain exclusive access to 100s of hours of research into every major Amazon software. Adapt the overview sheets and scoring system to your liking, letting you find the tools and AI solutions that truly best fit your needs and budget."
+        }
+      ],
+      "pricing": {
+        "mainOption": {
+          "price": "$1,497",
+          "title": "Full Course - Pay once, gain lifetime access (including all updates)",
+          "description": "The complete Amazon Ads Scaling System (Course, Templates, Software Overviews & Community)"
+        },
+        "paymentPlan": {
+          "price": "3 payments of $499/month",
+          "title": "Full Course - Gain lifetime access (including all updates) with 3 payments across the next 3 months",
+          "description": "The complete Amazon Ads Scaling System (Course, Templates, Software Overviews & Community)"
+        }
+      },
+      "testimonialStory": {
+        "name": "Tobias",
+        "title": "7Fig Amazon Seller",
+        "story": [
+          "I had always thought I had a decent understanding of PPC.",
+          "But as my brand grew and I was finally able to hire someone to manage our ads, I realized there was so much more to it.",
+          "I didn't have the time to guide them properly, and even when I did, I never felt like I REALLY knew what I was talking about.",
+          "Apart from \"target relevant / well performing keywords in exact\" I wasn't of much help.",
+          "Our ads were stagnant, and so was the overall brand performance.",
+          "My (junior) hire was constantly running after bids to keep the ACOS at a profitable level, without moving any needle.",
+          "All of it changed when I told J to get David's system.",
+          "Suddenly we knew exactly what and how we wanted to achieve with our ads.",
+          "His (and my) mind-dumbing manual bid changing days were over and we freed up time to work on other areas of the business.",
+          "The system is so well thought-out and detail oriented, it's crazy.",
+          "My only regret is not getting it a hell of a lot sooner!",
+          "The best thing is I get to use it over and over again.",
+          "Recently hired a 2nd marketing manager and her onboarding has barely been any work for me, just love it!",
+          "Thank you David for putting this together!"
+        ]
+      },
+      "faq": [
+        {
+          "question": "What is your Refund Policy?",
+          "answer": "Frankly, I'm very proud of what I've created here. And given my early clients' feedback, I'm confident you'll be more than happy with the value you'll receive! Therefore, I'm offering a 180 Day Full Refund Guarantee if for any reason you are unsatisfied!"
+        },
+        {
+          "question": "Is your beginners' course included in the A.A.S.S.?",
+          "answer": "No, but you won't need it as this course also covers the fundamentals."
+        },
+        {
+          "question": "Do I need to be using any particular Amazon PPC software?",
+          "answer": "No, but of course I'll talk about which features you need in which situation and you'll have the software overview to quickly see which tools have the respective feature. And you can adapt the scoring system to your needs."
+        },
+        {
+          "question": "Do the bulk campaign creation templates work with Amazon's new format?",
+          "answer": "Yes!"
+        },
+        {
+          "question": "What do I need for the course?",
+          "answer": "A free Google Drive account. Of course it would be ideal to have access to an Amazon ads account to actually make use of the system, but you can also just do the learning for now!"
+        },
+        {
+          "question": "Can you provide a custom invoice?",
+          "answer": "You'll automatically receive an email receipt that includes your or your company's name, address, this coaching platform's address, the amount paid, VAT if applicable to your location, and the purchased product. If you need this as a PDF, you can simply print that email via the 3 dots option provided by all standard email providers. I don't produce custom invoices."
+        },
+        {
+          "question": "Will I be able to ask for a certificate?",
+          "answer": "Yes, your Advanced Amazon Advertising certification is guaranteed upon completion."
+        },
+        {
+          "question": "Which platform are the templates based on?",
+          "answer": "Google Sheets! Not a pro? You don't need to be! Everything is built in a way that ANYBODY can benefit from them easily."
+        }
+      ],
+      "closing": {
+        "title": "Join the gang.",
+        "points": [
+          "They know automation & AI is the way forward.",
+          "They know how important software is for Amazon ads.",
+          "They know how crucial Amazon ads are for any success on Amazon.",
+          "I have a feeling you do too!"
+        ]
+      },
+      "automationSection": {
+        "title": "Automating Your Ad Spend Can Be Scary",
+        "points": [
+          "I've been there. I get it.",
+          "You're spending a lot of money on those ads.",
+          "You've been burned by previous agencies or automation tools.",
+          "You're worried about putting your budget into the hands of automation.",
+          "You're drowning in AI news and don't know where to start.",
+          "But you also know you want your time back.",
+          "You want your peace of mind back.",
+          "I can give that to you."
+        ]
+      }
+    },
+    "aboutPage": {
+      "title": "About me",
+      "intro": "Hey there, thanks for stopping by!",
+      "bio": [
+        "I joined the Amazon ecosystem in 2016, working for one of the major Amazon ads software players and consulting hundreds of brands and agencies over 4 years.",
+        "All of their challenges and frustrations taught me a lot, and I knew back then I wanted to do something about it.",
+        "First though, a year of Amazon Ads management followed in 2020 as a freelancer, using a first, very basic version of the A.A.S.S.",
+        "In 2021, I joined a top Amazon aggregator as their PPC co-lead, managing around $100k monthly ad spend across 50 brands.",
+        "Since 2022 I've been offering my ads services again (primarily for US sellers), and later created DDZIM LLC.",
+        "In 2020 I also created an Amazon PPC beginners' course, and I can't wait to go far beyond that this time and share ALL of my learnings, tricks, templates and tools with you!",
+        "Outside of PPC, I'm just a normal dude. I love football (the real one), Tennis and backpacking.",
+        "And yes, life is simply better with a dog!"
+      ],
+      "vision": {
+        "title": "My Vision & Mission",
+        "vision": "Make the whole Amazon Software market COMPLETELY transparent and provide the best possible Amazon ads course.",
+        "mission": "Make it crystal clear which tools can help sellers and advertisers the most. Help entrepreneurs and advertisers avoid wasting money and time by avoiding bad marketing strategies or insufficient tools."
+      },
+      "connect": {
+        "title": "Let's connect",
+        "description": "I love working with smart, environmentally conscious and interesting people from around the world. If you have an idea for a collaboration or just want to jam out on a podcast and/or YouTube video, let's chat.",
+        "contact": "Hit me up on LinkedIn, Twitter or via david(at)ddzim(dot)me"
+      }
+    }
+  },
+  "products": [
+    {
+      "id": "aass",
+      "name": "Amazon Ads Scaling System",
+      "shortDescription": "A clear path to succeeding on Amazon while saving countless hours in campaign creation and optimization. AND all of my software overviews, including the most crucial (unpublished) rankings for growing brands. AND a community that is just as eager to use automation in a smart and sensible way.",
+      "price": "$1,497",
+      "type": "Course",
+      "url": "https://courses.ddzim.me/p/amazon-ads-scaling-system",
+      "image": "assets/product-images/aass-thumbnail.png"
+    },
+    {
+      "id": "full-course-3x",
+      "name": "Full Course + 3x Coaching",
+      "shortDescription": "Everything from the A.A.S.S. + 3 hourly sessions with me personally helping you tackle any doubts or questions.",
+      "price": "$1,997",
+      "type": "Bundle",
+      "url": "https://courses.ddzim.me/p/full-course-3x-coaching",
+      "image": "assets/product-images/full-course-3x-coaching.png"
+    },
+    {
+      "id": "full-course-setup",
+      "name": "Full Course + Personal System Setup by David",
+      "shortDescription": "A.A.S.S. Setup & Initial Implementation",
+      "price": "$2,997",
+      "type": "Bundle",
+      "url": "https://courses.ddzim.me/p/full-course-personal-system-setup-by-david",
+      "image": "assets/product-images/full-course-personal-setup.png"
+    },
+    {
+      "id": "1-hour-consulting",
+      "name": "1 Hour Consulting (Amazon Ads / Software)",
+      "shortDescription": "One-on-one coaching session",
+      "type": "Coaching",
+      "url": "https://courses.ddzim.me/p/1-hour-ask-me-anything-on-amazon-ads-softwares",
+      "image": "assets/product-images/1-hour-consulting.png"
+    },
+    {
+      "id": "regular-coaching",
+      "name": "Regular Coaching Sessions",
+      "shortDescription": "Ongoing coaching support",
+      "price": "Starting at $119/week",
+      "type": "Coaching",
+      "url": "https://courses.ddzim.me/l/coaching/489924/regular-coaching-sessions-starting-at-119-per-week",
+      "image": "assets/product-images/regular-coaching.png"
+    },
+    {
+      "id": "managed-service",
+      "name": "Managed Service",
+      "shortDescription": "Full Amazon Ads management",
+      "type": "Coaching",
+      "url": "https://courses.ddzim.me/p/managed-services",
+      "image": "assets/product-images/managed-service.png"
+    },
+    {
+      "id": "free-tools",
+      "name": "66+ Free Amazon Tools & Discounted Software for Amazon Sellers",
+      "shortDescription": "The most complete list on the web of free and discounted software for Amazon sellers.",
+      "price": "Free",
+      "type": "Digital Download",
+      "url": "https://courses.ddzim.me/l/digital_download/39507/66-free-amazon-tools-discounted-software-for-amazon-sellers",
+      "image": "assets/product-images/free-amazon-tools.png"
+    }
+  ],
+  "footer": {
+    "copyright": "© David Zimmermann 2026"
+  }
+}

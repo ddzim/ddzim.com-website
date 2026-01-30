@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  background-color: #0a0b10;
+}
+
+::selection {
+  background: rgba(124, 77, 255, 0.6);
+  color: #ffffff;
+}
+
+.section-glow {
+  position: relative;
+}
+
+.section-glow::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    circle at 50% 0%,
+    rgba(124, 77, 255, 0.2),
+    transparent 60%
+  );
+  pointer-events: none;
+  z-index: 0;
+}
+
+.glass-card {
+  background: rgba(16, 18, 24, 0.72);
+  border: 1px solid rgba(124, 77, 255, 0.2);
+  backdrop-filter: blur(18px);
+}
+
+.shimmer-border {
+  background: linear-gradient(
+    120deg,
+    rgba(124, 77, 255, 0.35),
+    rgba(62, 247, 213, 0.4),
+    rgba(245, 98, 255, 0.35)
+  );
+  background-size: 200% 200%;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
