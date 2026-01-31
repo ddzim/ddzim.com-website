@@ -348,23 +348,105 @@ export default function App() {
         </div>
       </section>
 
-      <section className="bg-ink py-20">
-        <div className="mx-auto w-full max-w-6xl px-6">
+      <section className="relative bg-ink py-24">
+        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(70,240,255,0.12),_transparent_45%)]" />
+        <div className="relative mx-auto w-full max-w-6xl px-6">
           <SectionHeader
             eyebrow="Curriculum"
             title={pages.coursePage.whatYouLearn.title}
             subtitle={pages.coursePage.whatYouLearn.value}
           />
-          <div className="mt-12 grid gap-6 md:grid-cols-2">
-            {pages.coursePage.whatYouLearn.topics.map((topic) => (
-              <div
-                key={topic}
-                className="glass-card flex items-start gap-3 rounded-2xl p-4 text-sm text-mist"
+          <div className="mt-12 grid gap-8 lg:grid-cols-[0.95fr_1.05fr]">
+            <motion.div
+              initial="hidden"
+              whileInView="visible"
+              viewport={{ once: true, amount: 0.3 }}
+              variants={stagger}
+              className="space-y-6"
+            >
+              <motion.div
+                variants={fadeUp}
+                className="glass-card rounded-3xl p-6 shadow-neon"
               >
-                <span className="mt-1 h-2 w-2 rounded-full bg-blush" />
-                <span>{topic}</span>
-              </div>
-            ))}
+                <div className="flex items-center justify-between text-xs uppercase tracking-[0.3em] text-white/60">
+                  <span>Education Core</span>
+                  <span className="text-neon">{pages.coursePage.whatYouLearn.value}</span>
+                </div>
+                <h3 className="mt-4 text-2xl font-semibold text-white">
+                  Strategy that compounds every KPI.
+                </h3>
+                <p className="mt-3 text-sm text-mist">
+                  {pages.coursePage.intro.subtitle}
+                </p>
+                <div className="mt-6 overflow-hidden rounded-2xl border border-white/10 bg-white/5">
+                  <img
+                    src="/assets/images/profit-formula-screenshot.png"
+                    alt="Profit formula preview"
+                    className="h-56 w-full object-cover"
+                  />
+                </div>
+              </motion.div>
+              <motion.div
+                variants={fadeUp}
+                className="grid gap-4 rounded-3xl border border-white/10 bg-white/5 p-6"
+              >
+                <div className="flex items-center justify-between">
+                  <p className="text-sm font-semibold text-white">Outcome driven</p>
+                  <span className="rounded-full border border-white/20 bg-white/10 px-3 py-1 text-xs uppercase tracking-[0.2em] text-white/70">
+                    A.A.S.S.
+                  </span>
+                </div>
+                <p className="text-sm text-mist">
+                  Every module is built around decision frameworks, repeatable SOPs,
+                  and execution templates designed to move profit fast.
+                </p>
+                <div className="grid gap-3 text-xs text-white/70 sm:grid-cols-2">
+                  <div className="rounded-2xl border border-white/10 bg-ink/60 px-4 py-3">
+                    Tactical ad structures
+                  </div>
+                  <div className="rounded-2xl border border-white/10 bg-ink/60 px-4 py-3">
+                    Budget control systems
+                  </div>
+                  <div className="rounded-2xl border border-white/10 bg-ink/60 px-4 py-3">
+                    Target research playbooks
+                  </div>
+                  <div className="rounded-2xl border border-white/10 bg-ink/60 px-4 py-3">
+                    KPI impact tracking
+                  </div>
+                </div>
+              </motion.div>
+            </motion.div>
+            <motion.div
+              initial="hidden"
+              whileInView="visible"
+              viewport={{ once: true, amount: 0.2 }}
+              variants={stagger}
+              className="grid gap-4"
+            >
+              {pages.coursePage.whatYouLearn.topics.map((topic, index) => (
+                <motion.div
+                  key={topic}
+                  variants={fadeUp}
+                  className="group flex items-start gap-4 rounded-2xl border border-white/10 bg-white/5 p-4 text-sm text-mist transition hover:border-neon/40 hover:bg-white/10"
+                >
+                  <div className="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-2xl border border-white/10 bg-ink/60 text-xs font-semibold text-white/80 transition group-hover:border-neon/60 group-hover:text-white">
+                    {String(index + 1).padStart(2, "0")}
+                  </div>
+                  <div>
+                    <p className="text-white">{topic}</p>
+                    <p className="mt-2 text-xs text-white/50">
+                      Applied in real campaign builds, not theory slides.
+                    </p>
+                  </div>
+                </motion.div>
+              ))}
+            </motion.div>
+          </div>
+          <div className="mt-10 flex flex-wrap justify-center gap-4">
+            <Button href={products[0].url}>Unlock A.A.S.S.</Button>
+            <Button href={pages.homepage.hero.cta.url} variant="ghost">
+              Get the Free Training
+            </Button>
           </div>
         </div>
       </section>
@@ -433,6 +515,12 @@ export default function App() {
                 className="rounded-3xl border border-white/10"
               />
             </div>
+          </div>
+          <div className="mt-10 flex flex-wrap justify-center gap-4">
+            <Button href={products[0].url}>Start the System</Button>
+            <Button href={pages.homepage.hero.cta.url} variant="ghost">
+              Get the Free Chapter
+            </Button>
           </div>
         </div>
       </section>
