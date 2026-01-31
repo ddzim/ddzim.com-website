@@ -24,6 +24,67 @@ const navLinks = [
   { label: "FAQ", href: "#faq" },
 ];
 
+// Partner logos from pCloud folder
+const partnerLogos = [
+  { name: "SmartScout", file: "smartscout.png" },
+  { name: "Pacvue", file: "pacvue.png" },
+  { name: "BidX", file: "bidx.png" },
+  { name: "Sellozo", file: "sellozo.png" },
+  { name: "m19", file: "m19.png" },
+  { name: "Velocity Sellers", file: "velocity-sellers.png" },
+  { name: "Xena", file: "xena.png" },
+  { name: "Ecomist", file: "ecomist.png" },
+  { name: "Trellis", file: "trellis.png" },
+  { name: "OnlineMarketing.de", file: "onlinemarketing.de.png" },
+];
+
+const mediaLogos = [
+  { name: "NBC", file: "nbc.png" },
+  { name: "AP News", file: "ap news.png" },
+  { name: "Digital Journal", file: "digital journal.png" },
+  { name: "Barchart", file: "barchart.png" },
+  { name: "International Business Times", file: "international business times.png" },
+  { name: "US Business News", file: "usbusinessnews.png" },
+  { name: "American Press", file: "american press.png" },
+  { name: "BizWeekly", file: "bizweekly.png" },
+  { name: "Daily Tech Geek", file: "daily tech geek.png" },
+  { name: "The Financial Metrics", file: "the financial metrics.png" },
+];
+
+const LogoMarquee = ({ logos, direction = "left", speed = 30 }) => {
+  const duplicatedLogos = [...logos, ...logos];
+  return (
+    <div className="relative overflow-hidden py-4">
+      <motion.div
+        className="flex gap-12 items-center"
+        animate={{
+          x: direction === "left" ? ["0%", "-50%"] : ["-50%", "0%"],
+        }}
+        transition={{
+          x: {
+            duration: speed,
+            repeat: Infinity,
+            ease: "linear",
+          },
+        }}
+      >
+        {duplicatedLogos.map((logo, index) => (
+          <div
+            key={`${logo.name}-${index}`}
+            className="flex-shrink-0 px-4"
+          >
+            <img
+              src={`/assets/partners/${logo.file}`}
+              alt={logo.name}
+              className="h-10 w-auto max-w-[140px] object-contain opacity-70 grayscale hover:opacity-100 hover:grayscale-0 transition-all duration-300"
+            />
+          </div>
+        ))}
+      </motion.div>
+    </div>
+  );
+};
+
 const Button = ({ href, children, variant = "primary" }) => {
   const base =
     "inline-flex items-center justify-center rounded-full px-6 py-3 text-sm font-semibold tracking-wide transition";
@@ -161,21 +222,21 @@ export default function App() {
         </section>
       </div>
 
-      <section className="section-glow bg-carbon py-16">
-        <div className="relative z-10 mx-auto flex w-full max-w-5xl flex-col items-center gap-8 px-6">
+      <section className="section-glow bg-carbon py-16 overflow-hidden">
+        <div className="relative z-10 mx-auto flex w-full max-w-6xl flex-col items-center gap-6 px-6">
           <SectionHeader
             eyebrow="Global Proof"
             title={pages.homepage.featuredBy.title}
             subtitle="Recognized across the Amazon ecosystem, software platforms, and high-growth communities."
           />
-          <motion.img
-            initial={{ opacity: 0, y: 10 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.4 }}
-            src={`/${pages.homepage.featuredBy.image}`}
-            alt="Featured by"
-            className="w-full max-w-3xl opacity-80"
-          />
+          <div className="w-full mt-4">
+            <p className="text-xs uppercase tracking-[0.3em] text-white/50 text-center mb-2">Trusted by Industry Leaders</p>
+            <LogoMarquee logos={partnerLogos} direction="left" speed={25} />
+          </div>
+          <div className="w-full">
+            <p className="text-xs uppercase tracking-[0.3em] text-white/50 text-center mb-2">As Seen In</p>
+            <LogoMarquee logos={mediaLogos} direction="right" speed={30} />
+          </div>
         </div>
       </section>
 
